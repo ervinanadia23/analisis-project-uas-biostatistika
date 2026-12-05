@@ -1,0 +1,14 @@
+"Variabel","Tipe_R","Skala","Peran","N_terisi","N_missing","N_nilai_unik","Minimum","Maksimum","Rentang","N_tidak_valid"
+"age","numeric","Numerik","Prediktor",299,0,47,"40","95","55",0
+"anaemia","integer","Biner","Tidak digunakan dalam model",299,0,2,"0","1","1",0
+"creatinine_phosphokinase","integer","Numerik","Tidak digunakan dalam model",299,0,208,"23","7861","7838",0
+"diabetes","integer","Biner","Prediktor",299,0,2,"0","1","1",0
+"ejection_fraction","integer","Numerik","Prediktor",299,0,17,"14","80","66",0
+"high_blood_pressure","integer","Biner","Tidak digunakan dalam model",299,0,2,"0","1","1",0
+"platelets","numeric","Numerik","Tidak digunakan dalam model",299,0,176,"25100","850000","824900",0
+"serum_creatinine","numeric","Numerik","Prediktor",299,0,40,"0,5","9,4","8,9",0
+"serum_sodium","integer","Numerik","Prediktor",299,0,27,"113","148","35",0
+"sex","integer","Biner","Tidak digunakan dalam model",299,0,2,"0","1","1",0
+"smoking","integer","Biner","Tidak digunakan dalam model",299,0,2,"0","1","1",0
+"time","integer","Numerik","Variabel survival",299,0,148,"4","285","281",0
+"DEATH_EVENT","integer","Biner","Variabel survival",299,0,2,"0","1","1",0

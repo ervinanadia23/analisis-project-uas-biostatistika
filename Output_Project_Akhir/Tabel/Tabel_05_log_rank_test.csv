@@ -1,0 +1,5 @@
+"Variabel","Kelompok","n","Observed","Expected","Chi_square","df","p_value","Keputusan"
+"Kelompok usia","di bawah 60 tahun",129,31,"45,25","8,565",1,"0,003","H0 ditolak"
+"Kelompok usia","60 tahun ke atas",170,65,"50,75","8,565",1,"0,003","H0 ditolak"
+"Status diabetes","Tanpa diabetes",174,56,"55,03","0,041",1,"0,840","H0 tidak ditolak"
+"Status diabetes","Diabetes",125,40,"40,97","0,041",1,"0,840","H0 tidak ditolak"

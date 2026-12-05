@@ -1,0 +1,7 @@
+"Ukuran","Statistik","df","p_value","Keputusan"
+"Likelihood ratio test","69,160","5","<0,001","H0 ditolak"
+"Wald test","72,920","5","<0,001","H0 ditolak"
+"Score (log-rank) test","75,407","5","<0,001","H0 ditolak"
+"Log-likelihood parsial","-474,625","","",""
+"AIC","959,250","","",""
+"Kejadian per parameter","19,2","","",""

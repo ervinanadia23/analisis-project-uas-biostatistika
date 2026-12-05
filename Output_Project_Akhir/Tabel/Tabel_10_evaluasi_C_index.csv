@@ -1,0 +1,4 @@
+"Model","C_index","SE","IK95","Pasangan_konkordan","Pasangan_diskordan","Seri_skor"
+"Linear","0,7203","0,0285","0,6645 - 0,7761","15001","5825","0"
+"Kuadratik","0,7482","0,0264","0,6965 - 0,8000","15583","5243","0"
+"Selisih (kuadratik - linear)","0,0279","0,0119","0,0045 - 0,0514","","",""

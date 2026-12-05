@@ -1,0 +1,334 @@
+INTERPRETASI HASIL DAN PEMBAHASAN
+Dihasilkan otomatis dari output aktual dataset.
+
+1. PERSIAPAN DATA DAN PEMERIKSAAN AWAL
+======================================
+
+Dataset terdiri atas 299 observasi dan 13 variabel. Pemeriksaan menunjukkan 0 missing
+value dan 0 baris duplikat. Terdapat 0 waktu follow-up yang tidak positif dan 0 kode
+status di luar 0/1. Seluruh observasi dipertahankan dalam analisis. Sebanyak 96 pasien
+(32,1%) meninggal dan 203 pasien (67,9%) tersensor. Pengodean outcome asli dipertahankan.
+
+Catatan kualitas data: terdapat 2 nilai usia bukan bilangan bulat, dan pada serum
+kreatinin nilai 1,18 mg/dL muncul 11 kali (0 meninggal, 11 tersensor); nilai 1,83 mg/dL
+muncul 8 kali (8 meninggal, 0 tersensor). Pola nilai dua desimal yang berulang dapat
+mengindikasikan imputasi pada data sumber, tetapi dokumentasi yang dirujuk tidak
+menjelaskannya sehingga hal tersebut tidak dapat dipastikan. Apabila nilai tersebut
+memang hasil imputasi yang bergantung pada outcome, hubungan prediktor dengan mortalitas
+dapat terdistorsi. Observasi tidak dihapus karena tidak ada dasar untuk menyatakannya
+salah; temuan ini dilaporkan sebagai keterbatasan.
+
+2. ANALISIS STATISTIK DESKRIPTIF
+================================
+
+Rata-rata usia pasien 60,83 tahun (SD 11,89), median fraksi ejeksi 38%, median serum
+kreatinin 1,10 mg/dL, dan median natrium serum 137 mEq/L. Sebanyak 125 pasien (41,8%)
+memiliki diabetes. Median waktu follow-up 115 hari (rentang 4-285 hari).
+
+Secara deskriptif, pasien yang meninggal dibandingkan pasien tersensor memiliki rata-rata
+usia 65,22 vs 58,76 tahun; rata-rata fraksi ejeksi 33,47% vs 40,27%; median serum
+kreatinin 1,30 vs 1,00 mg/dL; rata-rata natrium serum 135,38 vs 137,22 mEq/L; serta
+proporsi diabetes 41,7% vs 41,9%. Perbandingan ini belum memperhitungkan perbedaan lama
+follow-up sehingga hubungan dengan mortalitas dievaluasi menggunakan analisis survival.
+Distribusi serum kreatinin menceng ke kanan (mean 1,39 > median 1,10), sehingga median
+lebih representatif.
+
+3. ANALISIS KAPLAN-MEIER
+========================
+
+Estimasi probabilitas survival adalah 0,882 (IK 95%: 0,846 - 0,920) pada hari ke-30,
+0,763 (IK 95%: 0,715 - 0,813) pada hari ke-90, dan 0,654 (IK 95%: 0,596 - 0,719) pada
+hari ke-180. Pada akhir pengamatan (hari ke-285), estimasi survival sebesar 0,576,
+didasarkan pada jumlah pasien berisiko yang semakin kecil sehingga ketidakpastiannya
+lebih besar. Sebanyak 69 dari 96 kematian (71,9%) terjadi dalam 90 hari pertama.
+
+Median survival tidak dapat diestimasi karena kurva survival tidak turun hingga 0,5
+selama periode pengamatan. Hal ini berarti estimasi probabilitas bertahan hidup masih di
+atas 50% pada akhir follow-up. Estimasi Kaplan-Meier mengasumsikan penyensoran bersifat
+non-informatif, suatu asumsi yang tidak dapat diverifikasi dari data ini.
+
+Perbandingan menurut kelompok usia: kelompok di bawah 60 tahun (n = 129; 31 kematian)
+memiliki S(90) = 0,850 dan S(180) = 0,749; kelompok 60 tahun ke atas (n = 170; 65
+kematian) memiliki S(90) = 0,697 dan S(180) = 0,582. H0: tidak terdapat perbedaan fungsi
+survival; H1: terdapat perbedaan fungsi survival; alfa = 0,05. Diperoleh chi-square =
+8,565 (df = 1; p = 0,003), sehingga H0 ditolak. Terdapat perbedaan fungsi survival yang
+bermakna secara statistik antar kelompok. Hasil ini bersifat univariat dan eksploratif
+(belum dikontrol terhadap prediktor lain).
+
+Perbandingan menurut status diabetes: kelompok Tanpa diabetes (n = 174; 56 kematian)
+memiliki S(90) = 0,763 dan S(180) = 0,659; kelompok Diabetes (n = 125; 40 kematian)
+memiliki S(90) = 0,762 dan S(180) = 0,650. H0: tidak terdapat perbedaan fungsi survival;
+H1: terdapat perbedaan fungsi survival; alfa = 0,05. Diperoleh chi-square = 0,041 (df =
+1; p = 0,840), sehingga H0 tidak ditolak. Tidak terdapat bukti yang cukup untuk
+menyatakan bahwa fungsi survival antar kelompok berbeda. Hasil ini bersifat univariat dan
+eksploratif (belum dikontrol terhadap prediktor lain).
+
+4. REGRESI COX UNIVARIAT
+========================
+
+Setiap prediktor diuji dengan H0: beta = 0 (tidak terdapat hubungan dengan hazard
+mortalitas) melawan H1: beta tidak sama dengan 0, pada alfa = 0,05 menggunakan uji Wald.
+HR menyatakan perbandingan laju kejadian sesaat (hazard), bukan probabilitas atau risiko
+kumulatif kematian.
+
+Usia (univariat): z Wald = 4,927, H0 ditolak. Setiap kenaikan usia 1 tahun berkaitan
+dengan hazard mortalitas 4,3% lebih tinggi (HR = 1,043; IK 95%: 1,026 - 1,061; p <
+0,001). Interval kepercayaan tidak mencakup 1, sehingga hubungan tersebut bermakna secara
+statistik.
+
+Fraksi ejeksi (univariat): z Wald = -4,297, H0 ditolak. Setiap kenaikan fraksi ejeksi 1
+poin persentase berkaitan dengan hazard mortalitas 4,5% lebih rendah (HR = 0,955; IK 95%:
+0,935 - 0,975; p < 0,001). Interval kepercayaan tidak mencakup 1, sehingga hubungan
+tersebut bermakna secara statistik.
+
+Serum kreatinin (univariat): z Wald = 5,296, H0 ditolak. Setiap kenaikan serum kreatinin
+1 mg/dL berkaitan dengan hazard mortalitas 33,6% lebih tinggi (HR = 1,336; IK 95%: 1,200
+- 1,487; p < 0,001). Interval kepercayaan tidak mencakup 1, sehingga hubungan tersebut
+bermakna secara statistik.
+
+Natrium serum (univariat): z Wald = -3,470, H0 ditolak. Setiap kenaikan natrium serum 1
+mEq/L berkaitan dengan hazard mortalitas 6,5% lebih rendah (HR = 0,935; IK 95%: 0,900 -
+0,971; p < 0,001). Interval kepercayaan tidak mencakup 1, sehingga hubungan tersebut
+bermakna secara statistik.
+
+Diabetes (univariat): z Wald = -0,202, H0 tidak ditolak. Pasien dengan diabetes,
+dibandingkan pasien tanpa diabetes, memiliki estimasi hazard mortalitas 4,1% lebih rendah
+(HR = 0,959; IK 95%: 0,639 - 1,440; p = 0,840). Interval kepercayaan mencakup 1, sehingga
+tidak terdapat bukti yang cukup mengenai hubungan tersebut.
+
+5. REGRESI COX MULTIVARIAT (MODEL LINEAR)
+=========================================
+
+Persamaan dugaan: h(t|X) = h0(t) exp(0,0459 x age - 0,0458 x ejection_fraction + 0,3404 x
+serum_creatinine - 0,0319 x serum_sodium + 0,1765 x diabetes).
+
+Secara simultan, likelihood ratio test menghasilkan chi-square = 69,160 (df = 5; p <
+0,001), Wald test = 72,920 (p < 0,001), dan score test = 75,407 (p < 0,001). AIC model
+linear sebesar 959,250.
+
+Usia (multivariat): z Wald = 4,990, H0 ditolak. Setiap kenaikan usia 1 tahun berkaitan
+dengan hazard mortalitas 4,7% lebih tinggi, dengan prediktor lain dalam model dianggap
+konstan (HR = 1,047; IK 95%: 1,028 - 1,066; p < 0,001). Interval kepercayaan tidak
+mencakup 1, sehingga hubungan tersebut bermakna secara statistik.
+
+Fraksi ejeksi (multivariat): z Wald = -4,379, H0 ditolak. Setiap kenaikan fraksi ejeksi 1
+poin persentase berkaitan dengan hazard mortalitas 4,5% lebih rendah, dengan prediktor
+lain dalam model dianggap konstan (HR = 0,955; IK 95%: 0,936 - 0,975; p < 0,001).
+Interval kepercayaan tidak mencakup 1, sehingga hubungan tersebut bermakna secara
+statistik.
+
+Serum kreatinin (multivariat): z Wald = 4,629, H0 ditolak. Setiap kenaikan serum
+kreatinin 1 mg/dL berkaitan dengan hazard mortalitas 40,5% lebih tinggi, dengan prediktor
+lain dalam model dianggap konstan (HR = 1,405; IK 95%: 1,217 - 1,623; p < 0,001).
+Interval kepercayaan tidak mencakup 1, sehingga hubungan tersebut bermakna secara
+statistik.
+
+Natrium serum (multivariat): z Wald = -1,386, H0 tidak ditolak. Setiap kenaikan natrium
+serum 1 mEq/L berkaitan dengan estimasi hazard mortalitas 3,1% lebih rendah, dengan
+prediktor lain dalam model dianggap konstan (HR = 0,969; IK 95%: 0,926 - 1,013; p =
+0,166). Interval kepercayaan mencakup 1, sehingga tidak terdapat bukti yang cukup
+mengenai hubungan tersebut.
+
+Diabetes (multivariat): z Wald = 0,813, H0 tidak ditolak. Pasien dengan diabetes,
+dibandingkan pasien tanpa diabetes, memiliki estimasi hazard mortalitas 19,3% lebih
+tinggi, dengan prediktor lain dalam model dianggap konstan (HR = 1,193; IK 95%: 0,780 -
+1,825; p = 0,416). Interval kepercayaan mencakup 1, sehingga tidak terdapat bukti yang
+cukup mengenai hubungan tersebut.
+
+Perbandingan univariat dan multivariat: perubahan HR adalah usia dari 1,043 menjadi
+1,047, fraksi ejeksi dari 0,955 menjadi 0,955, serum kreatinin dari 1,336 menjadi 1,405,
+natrium serum dari 0,935 menjadi 0,969, dan diabetes dari 0,959 menjadi 1,193. Natrium
+serum berubah dari bermakna (p < 0,001) menjadi tidak bermakna (p = 0,166). Arah estimasi
+diabetes berbalik, tetapi hal ini perlu dibaca bersama interval kepercayaannya yang
+mencakup 1 pada kedua model. Perbedaan antara estimasi kasar dan estimasi tersesuaikan
+dapat mencerminkan korelasi antarprediktor serta perancuan.
+
+Kesimpulan model multivariat linear: faktor yang berhubungan bermakna dengan hazard
+mortalitas adalah usia, fraksi ejeksi, dan serum kreatinin. Tidak terdapat bukti hubungan
+yang cukup untuk natrium serum dan diabetes. Karena data bersifat observasional, temuan
+ini merupakan asosiasi dan tidak membuktikan hubungan sebab-akibat.
+
+6. EVALUASI HUBUNGAN NONLINEAR USIA DAN FRAKSI EJEKSI
+=====================================================
+
+Kedua model bersifat nested, dibentuk dari 299 observasi dan 96 kejadian yang sama. H0:
+koefisien suku kuadrat usia dan fraksi ejeksi secara bersama-sama sama dengan nol; H1:
+minimal satu tidak sama dengan nol; alfa = 0,05. Likelihood ratio test menghasilkan
+chi-square = 15,680 (df = 2; p < 0,001), sehingga H0 ditolak. AIC model linear = 959,250
+dan model kuadratik = 947,570 (selisih linear - kuadratik = 11,680). AIC yang lebih kecil
+mendukung model kuadratik.
+
+Usia (kuadrat): beta = 0,001137 (SE = 0,000494; z = 2,299; p = 0,021), H0 ditolak.
+Terdapat bukti bahwa hubungan variabel ini dengan log-hazard tidak sepenuhnya linear.
+
+Fraksi ejeksi (kuadrat): beta = 0,002006 (SE = 0,000547; z = 3,665; p < 0,001), H0
+ditolak. Terdapat bukti bahwa hubungan variabel ini dengan log-hazard tidak sepenuhnya
+linear.
+
+Suku linear dan suku kuadrat dari variabel yang sama berkorelasi sangat tinggi (r usia
+dengan usia kuadrat = 0,993; r fraksi ejeksi dengan kuadratnya = 0,983). Karena itu
+koefisien dan p-value suku linear pada model kuadratik tidak boleh ditafsirkan sendiri;
+hubungan dibaca dari gabungan kedua suku melalui kurva relative hazard.
+
+Bentuk hubungan usia: koefisien kuadrat positif dengan titik balik (hazard terendah) pada
+43,9 tahun (rentang data 40-95). Di bawah titik tersebut terdapat 16 pasien (1 kematian)
+dan di atasnya 283 pasien (95 kematian). Titik balik berada di dekat tepi rentang data:
+hanya 16 pasien (5,4%) berada pada sisi yang lebih jarang. Pola pada sebagian besar data
+didominasi satu arah dan pembalikan di tepi tidak cukup kuat untuk disebut bentuk U.
+Dibandingkan titik balik, relative hazard pada nilai minimum data = 1,02 (IK 95%: 0,84 -
+1,24) dan pada nilai maksimum = 19,38 (IK 95%: 7,94 - 47,35). Interval tersebut tidak
+memperhitungkan ketidakpastian lokasi titik balik.
+
+Bentuk hubungan fraksi ejeksi: koefisien kuadrat positif dengan titik balik (hazard
+terendah) pada 50,5% (rentang data 14-80). Di bawah titik tersebut terdapat 260 pasien
+(88 kematian) dan di atasnya 39 pasien (8 kematian). Titik balik berada di dalam rentang
+data, sehingga kurva estimasi menyerupai bentuk U yang tidak harus simetris. Sisi yang
+lebih jarang mencakup 39 pasien (13,0%), sehingga bentuk pada daerah tersebut harus
+ditafsirkan secara hati-hati. Dibandingkan titik balik, relative hazard pada nilai
+minimum data = 14,49 (IK 95%: 6,22 - 33,73) dan pada nilai maksimum = 5,73 (IK 95%: 1,04
+- 31,55). Interval tersebut tidak memperhitungkan ketidakpastian lokasi titik balik.
+
+7. EVALUASI ASUMSI PROPORTIONAL HAZARDS (RESIDUAL SCHOENFELD)
+=============================================================
+
+Model linear (H0: hazard ratio konstan; H1: hazard ratio berubah terhadap waktu; alfa =
+0,05): Usia chi-square = 0,302 (df = 1; p = 0,583; H0 tidak ditolak); Fraksi ejeksi
+chi-square = 3,641 (df = 1; p = 0,056; H0 tidak ditolak); Serum kreatinin chi-square =
+1,032 (df = 1; p = 0,310; H0 tidak ditolak); Natrium serum chi-square = 0,175 (df = 1; p
+= 0,676; H0 tidak ditolak); Diabetes chi-square = 0,036 (df = 1; p = 0,849; H0 tidak
+ditolak). Global test: chi-square = 6,618 (df = 5; p = 0,251; H0 tidak ditolak).
+
+Tidak terdapat bukti yang cukup untuk menolak asumsi proportional hazards, baik per suku
+maupun secara global. Nilai p untuk fraksi ejeksi relatif dekat dengan 0,05 (di antara
+0,05 dan 0,10), sehingga pola residualnya perlu diperhatikan. Hasil tidak signifikan
+tidak membuktikan bahwa asumsi pasti terpenuhi, terutama dengan jumlah kejadian yang
+terbatas.
+
+Pola grafik model linear: pita 95% hasil pemulusan tidak memuat koefisien model pada
+fraksi ejeksi (hari 12-29); natrium serum (hari 4-10); diabetes (hari 4-10, hari 20-34).
+Hal ini menunjukkan adanya fluktuasi efek menurut waktu pada rentang tersebut. Uji
+cox.zph terutama peka terhadap tren yang sistematis terhadap waktu, sehingga fluktuasi
+yang naik-turun dapat tidak terdeteksi. Pita pemulusan bersifat titik demi titik dan
+merupakan aproksimasi, sehingga dipakai sebagai alat diagnostik visual, bukan uji. Pola
+di awal dan akhir waktu perlu dibaca hati-hati karena dipengaruhi sedikit titik.
+Kesimpulan mempertimbangkan uji statistik dan grafik secara bersama.
+
+Model kuadratik (H0: hazard ratio konstan; H1: hazard ratio berubah terhadap waktu; alfa
+= 0,05): Usia chi-square = 0,022 (df = 1; p = 0,881; H0 tidak ditolak); Usia (kuadrat)
+chi-square = 0,021 (df = 1; p = 0,885; H0 tidak ditolak); Fraksi ejeksi chi-square =
+3,054 (df = 1; p = 0,081; H0 tidak ditolak); Fraksi ejeksi (kuadrat) chi-square = 1,955
+(df = 1; p = 0,162; H0 tidak ditolak); Serum kreatinin chi-square = 0,222 (df = 1; p =
+0,638; H0 tidak ditolak); Natrium serum chi-square = 0,084 (df = 1; p = 0,772; H0 tidak
+ditolak); Diabetes chi-square = 0,048 (df = 1; p = 0,827; H0 tidak ditolak). Global test:
+chi-square = 6,618 (df = 7; p = 0,470; H0 tidak ditolak).
+
+Tidak terdapat bukti yang cukup untuk menolak asumsi proportional hazards, baik per suku
+maupun secara global. Nilai p untuk fraksi ejeksi relatif dekat dengan 0,05 (di antara
+0,05 dan 0,10), sehingga pola residualnya perlu diperhatikan. Hasil tidak signifikan
+tidak membuktikan bahwa asumsi pasti terpenuhi, terutama dengan jumlah kejadian yang
+terbatas.
+
+Pola grafik model kuadratik: pita 95% hasil pemulusan tidak memuat koefisien model pada
+fraksi ejeksi (hari 13-31, hari 221-241); fraksi ejeksi (kuadrat) (hari 14-31); natrium
+serum (hari 4-10); diabetes (hari 4-10, hari 20-34). Hal ini menunjukkan adanya fluktuasi
+efek menurut waktu pada rentang tersebut. Uji cox.zph terutama peka terhadap tren yang
+sistematis terhadap waktu, sehingga fluktuasi yang naik-turun dapat tidak terdeteksi.
+Pita pemulusan bersifat titik demi titik dan merupakan aproksimasi, sehingga dipakai
+sebagai alat diagnostik visual, bukan uji. Pola di awal dan akhir waktu perlu dibaca
+hati-hati karena dipengaruhi sedikit titik. Kesimpulan mempertimbangkan uji statistik dan
+grafik secara bersama.
+
+Uji gabungan per variabel pada model kuadratik: usia chi-square = 0,024 (df = 2; p =
+0,988) dan fraksi ejeksi chi-square = 5,295 (df = 2; p = 0,071).
+
+8. EVALUASI DISKRIMINASI MODEL (HARRELL'S C-INDEX)
+==================================================
+
+C-index model linear = 0,7203 (SE = 0,0285; IK 95%: 0,6645 - 0,7761) dan model kuadratik
+= 0,7482 (SE = 0,0264; IK 95%: 0,6965 - 0,8000). Pada model kuadratik, sekitar 74,8%
+pasangan pasien yang dapat dibandingkan diurutkan secara benar, yaitu pasien dengan skor
+risiko lebih tinggi mengalami kematian lebih dahulu. Nilai 0,5 setara tebakan acak dan
+nilai 1 menunjukkan diskriminasi sempurna.
+
+Selisih C-index (kuadratik - linear) = 0,0279 (IK 95%: 0,0045 - 0,0514). Model kuadratik
+memiliki estimasi diskriminasi lebih tinggi dan interval selisih tidak mencakup nol.
+Seluruh nilai merupakan apparent performance pada data yang sama dengan data pembentukan
+model, sehingga cenderung optimistis dan model tidak dapat disebut telah tervalidasi,
+baik secara internal maupun eksternal.
+
+9. PERBANDINGAN MODEL DAN PENENTUAN MODEL AKHIR
+===============================================
+
+Kriteria kecocokan: LRT menunjukkan peningkatan kecocokan yang bermakna (p < 0,001) dan
+AIC lebih kecil pada model kuadratik. Diskriminasi: C-index berubah sebesar 0,0279 (IK
+95%: 0,0045 - 0,0514). Asumsi PH: model linear tidak menunjukkan indikasi pelanggaran (p
+global 0,251) dan model kuadratik tidak menunjukkan indikasi pelanggaran (p global
+0,470).
+
+Model kuadratik dipilih sebagai model akhir karena didukung secara konsisten oleh LRT dan
+AIC, memiliki estimasi C-index lebih tinggi, dan tidak menunjukkan indikasi pelanggaran
+asumsi PH berdasarkan uji Schoenfeld (fluktuasi pada grafik tetap dicatat sebagai
+keterbatasan). Konsekuensinya, pengaruh usia dan fraksi ejeksi tidak dapat diringkas
+dengan satu HR dan harus disajikan melalui kurva atau perbandingan nilai tertentu.
+
+Pada model kuadratik sebagai model acuan akhir:
+
+Setiap kenaikan serum kreatinin 1 mg/dL berkaitan dengan hazard mortalitas 30,6% lebih
+tinggi, dengan prediktor lain dalam model dianggap konstan (HR = 1,306; IK 95%: 1,122 -
+1,520; p < 0,001). Interval kepercayaan tidak mencakup 1, sehingga hubungan tersebut
+bermakna secara statistik.
+
+Setiap kenaikan natrium serum 1 mEq/L berkaitan dengan estimasi hazard mortalitas 2,8%
+lebih rendah, dengan prediktor lain dalam model dianggap konstan (HR = 0,972; IK 95%:
+0,928 - 1,018; p = 0,225). Interval kepercayaan mencakup 1, sehingga tidak terdapat bukti
+yang cukup mengenai hubungan tersebut.
+
+Pasien dengan diabetes, dibandingkan pasien tanpa diabetes, memiliki estimasi hazard
+mortalitas 27,8% lebih tinggi, dengan prediktor lain dalam model dianggap konstan (HR =
+1,278; IK 95%: 0,829 - 1,971; p = 0,266). Interval kepercayaan mencakup 1, sehingga tidak
+terdapat bukti yang cukup mengenai hubungan tersebut.
+
+Untuk usia (referensi 60 tahun): 50 tahun: RH = 0,78 (IK 95%: 0,59 - 1,02); 70 tahun: RH
+= 1,61 (IK 95%: 1,37 - 1,91); 80 tahun: RH = 3,27 (IK 95%: 2,29 - 4,68).
+
+Untuk fraksi ejeksi (referensi 38%): 20%: RH = 4,73 (IK 95%: 2,84 - 7,87); 30%: RH = 1,70
+(IK 95%: 1,44 - 2,01); 50%: RH = 0,73 (IK 95%: 0,58 - 0,93); 60%: RH = 0,88 (IK 95%: 0,49
+- 1,57).
+
+10. RINGKASAN HASIL ANALISIS
+============================
+
+Sampel: 299 pasien, 96 kematian (32,1%). Survival Kaplan-Meier: 0,763 pada 90 hari dan
+0,654 pada 180 hari; median survival tidak tercapai.
+
+Cox multivariat linear: prediktor bermakna adalah usia, fraksi ejeksi, dan serum
+kreatinin; tidak bermakna: natrium serum dan diabetes.
+
+Nonlinearitas: LRT chi-square = 15,680 (df = 2; p < 0,001); AIC 959,250 (linear) vs
+947,570 (kuadratik).
+
+Asumsi PH (p global): linear 0,251; kuadratik 0,470. C-index: linear 0,7203; kuadratik
+0,7482. Keputusan model akhir: Kuadratik.
+
+Pada model akhir (kuadratik), prediktor berbentuk linear yang berhubungan bermakna dengan
+hazard mortalitas adalah serum kreatinin. Hubungan usia dan fraksi ejeksi dibaca dari
+kurva relative hazard.
+
+11. KETERBATASAN ANALISIS
+=========================
+
+(1) Desain observasional tidak memungkinkan kesimpulan kausal dan perancu yang tidak
+diukur atau tidak dimasukkan dalam model mungkin ada. (2) Ukuran sampel relatif kecil
+(299 pasien; 96 kematian) dan data pada nilai ekstrem jarang. (3) Subjek berasal dari
+satu wilayah (Faisalabad, Pakistan), berusia minimal 40 tahun, dengan disfungsi sistolik
+ventrikel kiri NYHA kelas III-IV, sehingga generalisasi terbatas. (4) Definisi beberapa
+variabel, termasuk diabetes, serta cara dan waktu pengukuran laboratorium tidak
+dijelaskan secara rinci. (5) Terdapat pola nilai berulang yang tidak dijelaskan pada data
+sumber (Tabel 1c). (6) Bentuk kuadratik memaksakan pola parabola dan sensitif terhadap
+nilai ekstrem. (7) Serum kreatinin dan natrium serum diasumsikan linear sesuai rancangan.
+(8) Tidak dilakukan validasi internal maupun eksternal dan tidak dievaluasi kalibrasi,
+sehingga model belum layak untuk prediksi klinis.
+
+(9) Grafik residual Schoenfeld model akhir menunjukkan fluktuasi pada beberapa rentang
+waktu untuk fraksi ejeksi, fraksi ejeksi (kuadrat), natrium serum, dan diabetes; hazard
+ratio perlu dipandang sebagai ringkasan selama follow-up.

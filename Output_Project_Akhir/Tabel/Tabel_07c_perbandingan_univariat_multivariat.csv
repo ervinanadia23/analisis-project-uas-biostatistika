@@ -1,0 +1,6 @@
+"Variabel","HR_univariat","p_univariat","HR_multivariat","p_multivariat","Perubahan_beta_persen","Signifikansi"
+"Usia","1,043","<0,001","1,047","<0,001","8,8","Tetap: bermakna"
+"Fraksi ejeksi","0,955","<0,001","0,955","<0,001","0,9","Tetap: bermakna"
+"Serum kreatinin","1,336","<0,001","1,405","<0,001","17,5","Tetap: bermakna"
+"Natrium serum","0,935","<0,001","0,969","0,166","52,8","Berubah menjadi tidak bermakna"
+"Diabetes","0,959","0,840","1,193","0,416","521,8","Tetap: tidak bermakna"

@@ -1,0 +1,291 @@
+RINGKASAN PENGUJIAN HIPOTESIS
+Aturan: p <= 0,05 maka H0 ditolak; p > 0,05 maka H0 tidak ditolak.
+
+[1] Log-Rank Test - Kelompok usia
+  1. H0              : Tidak terdapat perbedaan fungsi survival antar kelompok
+  2. H1              : Terdapat perbedaan fungsi survival antar kelompok
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square log-rank = 8,565 (df = 1)
+  5. p-value         : 0,003
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Terdapat perbedaan fungsi survival yang bermakna menurut kelompok usia.
+
+[2] Log-Rank Test - Status diabetes
+  1. H0              : Tidak terdapat perbedaan fungsi survival antar kelompok
+  2. H1              : Terdapat perbedaan fungsi survival antar kelompok
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square log-rank = 0,041 (df = 1)
+  5. p-value         : 0,840
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup mengenai perbedaan fungsi survival menurut status diabetes.
+
+[3] Cox univariat (Wald) - Usia
+  1. H0              : beta = 0
+  2. H1              : beta tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = 4,927 (df = 1)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Usia berhubungan dengan hazard mortalitas (model univariat).
+
+[4] Cox univariat (Wald) - Fraksi ejeksi
+  1. H0              : beta = 0
+  2. H1              : beta tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = -4,297 (df = 1)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Fraksi ejeksi berhubungan dengan hazard mortalitas (model univariat).
+
+[5] Cox univariat (Wald) - Serum kreatinin
+  1. H0              : beta = 0
+  2. H1              : beta tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = 5,296 (df = 1)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Serum kreatinin berhubungan dengan hazard mortalitas (model univariat).
+
+[6] Cox univariat (Wald) - Natrium serum
+  1. H0              : beta = 0
+  2. H1              : beta tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = -3,470 (df = 1)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Natrium serum berhubungan dengan hazard mortalitas (model univariat).
+
+[7] Cox univariat (Wald) - Diabetes
+  1. H0              : beta = 0
+  2. H1              : beta tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = -0,202 (df = 1)
+  5. p-value         : 0,840
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup mengenai hubungan diabetes dengan hazard mortalitas (model univariat).
+
+[8] Cox multivariat (uji simultan) - Likelihood ratio test
+  1. H0              : beta1 = beta2 = beta3 = beta4 = beta5 = 0
+  2. H1              : Minimal satu koefisien tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square = 69,160 (df = 5)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Prediktor secara simultan berhubungan dengan hazard mortalitas.
+
+[9] Cox multivariat (uji simultan) - Wald test
+  1. H0              : beta1 = beta2 = beta3 = beta4 = beta5 = 0
+  2. H1              : Minimal satu koefisien tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square = 72,920 (df = 5)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Prediktor secara simultan berhubungan dengan hazard mortalitas.
+
+[10] Cox multivariat (uji simultan) - Score (log-rank) test
+  1. H0              : beta1 = beta2 = beta3 = beta4 = beta5 = 0
+  2. H1              : Minimal satu koefisien tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square = 75,407 (df = 5)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Prediktor secara simultan berhubungan dengan hazard mortalitas.
+
+[11] Cox multivariat linear (Wald) - Usia
+  1. H0              : beta = 0
+  2. H1              : beta tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = 4,990 (df = 1)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Usia berhubungan dengan hazard mortalitas setelah penyesuaian.
+
+[12] Cox multivariat linear (Wald) - Fraksi ejeksi
+  1. H0              : beta = 0
+  2. H1              : beta tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = -4,379 (df = 1)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Fraksi ejeksi berhubungan dengan hazard mortalitas setelah penyesuaian.
+
+[13] Cox multivariat linear (Wald) - Serum kreatinin
+  1. H0              : beta = 0
+  2. H1              : beta tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = 4,629 (df = 1)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Serum kreatinin berhubungan dengan hazard mortalitas setelah penyesuaian.
+
+[14] Cox multivariat linear (Wald) - Natrium serum
+  1. H0              : beta = 0
+  2. H1              : beta tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = -1,386 (df = 1)
+  5. p-value         : 0,166
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup mengenai hubungan natrium serum dengan hazard mortalitas setelah penyesuaian.
+
+[15] Cox multivariat linear (Wald) - Diabetes
+  1. H0              : beta = 0
+  2. H1              : beta tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = 0,813 (df = 1)
+  5. p-value         : 0,416
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup mengenai hubungan diabetes dengan hazard mortalitas setelah penyesuaian.
+
+[16] LRT linear vs kuadratik - Suku kuadrat usia dan fraksi ejeksi
+  1. H0              : beta(usia^2) = beta(EF^2) = 0
+  2. H1              : Minimal satu koefisien suku kuadrat tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square likelihood ratio = 15,680 (df = 2)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Penambahan suku kuadrat meningkatkan kecocokan model secara bermakna.
+
+[17] Suku kuadrat (Wald) - Usia (kuadrat)
+  1. H0              : beta suku kuadrat = 0
+  2. H1              : beta suku kuadrat tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = 2,299 (df = 1)
+  5. p-value         : 0,021
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Terdapat bukti kelengkungan: Usia (kuadrat) bermakna.
+
+[18] Suku kuadrat (Wald) - Fraksi ejeksi (kuadrat)
+  1. H0              : beta suku kuadrat = 0
+  2. H1              : beta suku kuadrat tidak sama dengan 0
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : z Wald = 3,665 (df = 1)
+  5. p-value         : <0,001
+  6. Keputusan       : H0 ditolak
+  7. Kesimpulan      : Terdapat bukti kelengkungan: Fraksi ejeksi (kuadrat) bermakna.
+
+[19] Proportional hazards - linear - Usia
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 0,302 (df = 1)
+  5. p-value         : 0,583
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Usia).
+
+[20] Proportional hazards - linear - Fraksi ejeksi
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 3,641 (df = 1)
+  5. p-value         : 0,056
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Fraksi ejeksi).
+
+[21] Proportional hazards - linear - Serum kreatinin
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 1,032 (df = 1)
+  5. p-value         : 0,310
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Serum kreatinin).
+
+[22] Proportional hazards - linear - Natrium serum
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 0,175 (df = 1)
+  5. p-value         : 0,676
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Natrium serum).
+
+[23] Proportional hazards - linear - Diabetes
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 0,036 (df = 1)
+  5. p-value         : 0,849
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Diabetes).
+
+[24] Proportional hazards - linear - Global test
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 6,618 (df = 5)
+  5. p-value         : 0,251
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Global test).
+
+[25] Proportional hazards - kuadratik - Usia
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 0,022 (df = 1)
+  5. p-value         : 0,881
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Usia).
+
+[26] Proportional hazards - kuadratik - Usia (kuadrat)
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 0,021 (df = 1)
+  5. p-value         : 0,885
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Usia (kuadrat)).
+
+[27] Proportional hazards - kuadratik - Fraksi ejeksi
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 3,054 (df = 1)
+  5. p-value         : 0,081
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Fraksi ejeksi).
+
+[28] Proportional hazards - kuadratik - Fraksi ejeksi (kuadrat)
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 1,955 (df = 1)
+  5. p-value         : 0,162
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Fraksi ejeksi (kuadrat)).
+
+[29] Proportional hazards - kuadratik - Serum kreatinin
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 0,222 (df = 1)
+  5. p-value         : 0,638
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Serum kreatinin).
+
+[30] Proportional hazards - kuadratik - Natrium serum
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 0,084 (df = 1)
+  5. p-value         : 0,772
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Natrium serum).
+
+[31] Proportional hazards - kuadratik - Diabetes
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 0,048 (df = 1)
+  5. p-value         : 0,827
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Diabetes).
+
+[32] Proportional hazards - kuadratik - Global test
+  1. H0              : Hazard ratio konstan sepanjang waktu (asumsi PH terpenuhi)
+  2. H1              : Hazard ratio berubah sepanjang waktu (asumsi PH tidak terpenuhi)
+  3. Taraf signifikan: alfa = 0,05
+  4. Statistik uji   : Chi-square Schoenfeld = 6,618 (df = 7)
+  5. p-value         : 0,470
+  6. Keputusan       : H0 tidak ditolak
+  7. Kesimpulan      : Tidak terdapat bukti yang cukup untuk menolak asumsi PH (Global test).
+
